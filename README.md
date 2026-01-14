@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="YOUR_RESUME_LINK">📄 Resume</a> •
-  <a href="mailto:atult2620@gmail.com">📧 Email</a> •
+  <a href="mailto:aloksinghsuman271003@gmail.com">📧 Email</a> •
   <a href="https://linkedin.com/in/YOUR_LINKEDIN">💼 LinkedIn</a>
 </p>
 
@@ -27,7 +27,7 @@
 - ⚙️ **Specialized In:** Microservices scaling & distributed systems (Kafka / Redis)  
 - 📐 **Enhancing:** System Design, GenAI workflows & Cloud Infrastructure  
 - 🤝 **Collaboration:** Open Source & AI-driven startups  
-- 📬 **Reach Me:** atult2620@gmail.com  
+- 📬 **Reach Me:** aloksinghsuman271003@gmail.com  
 
 ---
 
@@ -81,7 +81,7 @@
 ## 🐍 Activity Stream
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?
-  username=AtulTiwar1170&
+  username=aloksingh2366&
   theme=tokyo-night" />
 </p>
 
@@ -99,13 +99,13 @@
 
 ## 🌐 Let's Connect
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-  <a href="https://github.com/AtulTiwar1170">
+  <a href="">
+    <img src="https://www.linkedin.com/in/alok-singh-suman/" />
+  </a>AtulTiwar1170
+  <a href="https://github.com/aloksingh2366/">
     <img src="https://skillicons.dev/icons?i=github" />
   </a>
-  <a href="mailto:atult2620@gmail.com">
+  <a href="mailto:aloksinghsuman271003@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" />
   </a>
 </p>
